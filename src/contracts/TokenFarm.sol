@@ -35,7 +35,7 @@ contract TokenFarm {
 
     function issueTokens() public {
         require(msg.sender == owner, 'function caller must be owner' );
-        for (uint8 i; i < stakers.length ; i++){            
+        for (uint256 i; i < stakers.length ; i++){            
             address investor = stakers[i];
             if (isStaking[investor]){
                 uint balance = stakingBalance[investor];
